@@ -1,4 +1,5 @@
 # 🚀 GMSSH 公益镜像加速站：不让技术被“墙”阻隔
+> **GMSSH（极目桌面）生态** · 官网 <https://www.gm.cn> · 文档 <https://doc.gm.cn> · 社区 <https://hub.gm.cn>
 <p align="left">
   <strong>English</strong> | <a href="./README_EN.md">English</a>
 </p>
