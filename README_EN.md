@@ -1,7 +1,7 @@
 # 🚀 GMSSH Public Image Mirror: Breaking Boundaries for Developers
 
 <p align="left">
-  <a href="./README.md">简体中文</a> | <strong简体中文</strong>
+  <a href="./README.md">简体中文</a> | <strong>English</strong>
 </p>
 
 [![](https://img.shields.io/badge/Status-Online-brightgreen)](#) 
